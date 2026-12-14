@@ -1,51 +1,38 @@
 # Excel-Data-Analytics-Projects
-" My Excel Data Analytics Portfolio – # Excel Data Analytics Portfolio
+# Hi, I'm Shivam Dhakrey 👋
 
-Welcome to my Data Analytics Portfolio!
+### Aspiring Data Analyst | Excel | Power BI | SQL
 
-I am learning Data Analytics and building practical projects using Microsoft Excel.
+I am a B.Com student passionate about Data Analytics. I enjoy working with messy datasets, cleaning data, analyzing business performance, and creating dashboards.
 
-## Skills
+### About Me
+- Completed Excel learning with practical projects.
+- Currently learning Power BI and SQL.
+- Practicing real-world data cleaning and analysis.
+- Building projects to improve my analytical skills.
+
+### Technical Skills
+
+**Excel**
 - Data Cleaning
-- Data Transformation
-- Excel Formulas
+- Power Query
+- Pivot Tables
 - VLOOKUP, XLOOKUP
 - INDEX & MATCH
-- SUMIFS, COUNTIFS
-- Pivot Tables
-- Interactive Dashboards
-- Business Data Analysis
+- Excel Dashboards
 
-## Projects
+**Power BI**
+- Currently Learning
 
-### 1. E-commerce Sales Analysis
-- Cleaned messy sales data
-- Analyzed sales and revenue
-- Created an interactive dashboard
+**SQL**
+- Currently Learning
 
-### 2. E-commerce Analysis – Project 2
-- Data cleaning and transformation
-- Business performance analysis
-- Dashboard creation
+### My Projects
+- E-commerce Sales Analysis
+- HR Analytics Dashboard
+- IT Software Company Analysis
 
-### 3. E-commerce Analysis – Project 3
-- Excel formulas and Pivot Tables
-- Sales performance analysis
+### Career Goal
+To become a skilled Data Analyst by working on practical business problems and continuously improving my technical skills.
 
-### 4. HR Analytics
-- Employee data cleaning
-- HR metrics analysis
-- HR dashboard creation
-
-### 5. IT Software Company Analysis
-- Project and business data cleaning
-- Revenue and performance analysis
-- Interactive Excel dashboard
-
-## Tools
-- Microsoft Excel
-- GitHub
-
-## About Me
-Aspiring Data Analyst | B.Com Student | Learning Excel, Power BI and SQL.
-
+Thanks for visiting my profile!
